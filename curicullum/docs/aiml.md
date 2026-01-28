@@ -2,7 +2,7 @@
 ## First year 
 ### Course names for first sem
 - Induction Programme
-- Professional English - 1
+- Professional English 
 - Matrices and calculus 
 - Engineering Physics
 - Engineering Chemistry
